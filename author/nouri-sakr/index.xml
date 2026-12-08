@@ -21,6 +21,53 @@
     </item>
     
     <item>
+      <title>ECML PKDD 2026, European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases</title>
+      <link>https://www.raxlab.science/talk/260907-ecml/</link>
+      <pubDate>Mon, 07 Sep 2026 08:30:00 +0200</pubDate>
+      <guid>https://www.raxlab.science/talk/260907-ecml/</guid>
+      <description>&lt;p&gt;At &lt;strong&gt;ECML PKDD 2026 (European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases)&lt;/strong&gt; in Naples, &lt;strong&gt;Ali Elaswad&lt;/strong&gt; presented our paper 
+&lt;a href=&#34;https://www.raxlab.science/publication/elaswad-2026-ecml/&#34;&gt;Decision-Focused Learning for Operating Room Scheduling Under Uncertain Surgery Durations with Two-Stage Stochastic Optimization&lt;/a&gt;, joint work with Nouri Sakr (The American University in Cairo).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Instead of training surgery-duration predictors only to minimize prediction error, the approach trains them to produce better schedules, comparing several decision-focused models including SPO+.&lt;/li&gt;
+&lt;li&gt;A second-stage recourse step adjusts the schedule as actual surgery durations become known, within a two-stage stochastic programming framework.&lt;/li&gt;
+&lt;li&gt;On about 5,663 neurosurgical records from a Chilean hospital and a large Monte Carlo simulation, the SPO+ model with recourse delivered higher operating room utilization and throughput, and lower 95th-percentile overtime, than the baseline. A tunable penalty parameter lets hospitals align the schedule with their own overtime policy.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The 
+&lt;a href=&#34;https://github.com/alyelaswad/OR-Scheduling&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;code&lt;/a&gt; and a 
+&lt;a href=&#34;https://huggingface.co/datasets/alyelaswad/OR-synthetic-proxy&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;synthetic proxy dataset&lt;/a&gt; are publicly available. This work is part of our 
+&lt;a href=&#34;https://www.raxlab.science/project/fondecyt2023/&#34;&gt;&lt;strong&gt;FONDECYT project&lt;/strong&gt;&lt;/a&gt; and our ongoing collaboration with The American University in Cairo on data-driven healthcare operations.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>IFORS 2026, 24th Conference of the International Federation of Operational Research Societies</title>
+      <link>https://www.raxlab.science/talk/260713-ifors/</link>
+      <pubDate>Mon, 13 Jul 2026 08:30:00 +0200</pubDate>
+      <guid>https://www.raxlab.science/talk/260713-ifors/</guid>
+      <description>&lt;p&gt;At &lt;strong&gt;IFORS 2026 (24th Conference of the International Federation of Operational Research Societies)&lt;/strong&gt; in Vienna, our group shared three contributions spanning industrial maintenance, aircraft maintenance planning, and healthcare management.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Ricardo Askenasy&lt;/strong&gt; presented &lt;em&gt;Prognostic-Prescriptive Framework Based on Two-Phase Wiener Processes and Dynamic Programming for Maintenance Optimization&lt;/em&gt; (with Alejandro Mac Cawley, Margarita Castro, Anthony D. Cho, Gonzalo Ruz, Lucas Salcedo, and Tomás Stuck). The framework models equipment degradation as a two-phase Wiener process, estimates remaining useful life from sensor data under uncertainty, and feeds the resulting failure distributions into a dynamic programming model that prescribes risk-aware maintenance actions in wine bottling lines. This work presents results of the 
+&lt;a href=&#34;https://www.raxlab.science/project/fondef2024plasma/&#34;&gt;&lt;strong&gt;PLASMA project&lt;/strong&gt;&lt;/a&gt; in collaboration with Viña Concha y Toro.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Javier Torres&lt;/strong&gt; presented &lt;em&gt;Learning-Informed Rolling Horizon Optimization for Aircraft Maintenance Tasks Scheduling&lt;/em&gt; (with Nouri Sakr). The model schedules maintenance tasks across multiple checks while accounting for variability in task durations and non-routine work, with uncertainty bounds learned from operational data and embedded in a rolling-horizon framework. Validated with data from an airline partner, the best policy yields makespans within 4% of the perfect-information benchmark. This work is part of our 
+&lt;a href=&#34;https://www.raxlab.science/project/fondecyt2023/&#34;&gt;&lt;strong&gt;FONDECYT project&lt;/strong&gt;&lt;/a&gt; and our 
+&lt;a href=&#34;https://www.raxlab.science/project/prescriptivemaintenance/&#34;&gt;&lt;strong&gt;predictive and prescriptive maintenance&lt;/strong&gt;&lt;/a&gt; line.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Raúl Araneda&lt;/strong&gt; presented &lt;em&gt;A Prescriptive Simulation-Hybrid Optimization Framework for Capacity Planning in Minimally Invasive Gynecology&lt;/em&gt;. Combining discrete-event simulation of the full patient pathway with hybrid optimization at CRS Cordillera, Chile, the approach identifies bottlenecks in appointment scheduling and resource allocation and projects a 34% increase in patients receiving timely treatment. This work is part of our 
+&lt;a href=&#34;https://www.raxlab.science/project/fondecyt2023/&#34;&gt;&lt;strong&gt;FONDECYT project&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Together, these talks highlight how our 
+&lt;a href=&#34;https://www.raxlab.science/project/fondecyt2023/&#34;&gt;FONDECYT&lt;/a&gt;, 
+&lt;a href=&#34;https://www.raxlab.science/project/fondef2024plasma/&#34;&gt;PLASMA&lt;/a&gt;, and 
+&lt;a href=&#34;https://www.raxlab.science/project/prescriptivemaintenance/&#34;&gt;maintenance&lt;/a&gt; lines bring operations research and data-driven methods to real decisions in industry, aviation, and public health.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
       <title>Scheduling Mixed-Criticality Systems on Varying-Speed Processors: A Meta-Reinforcement Learning Approach for Non-Preemptive Tasks</title>
       <link>https://www.raxlab.science/publication/elmahdy-2026-mixedcrit-ieeeaccess/</link>
       <pubDate>Fri, 05 Jun 2026 00:00:00 +0000</pubDate>

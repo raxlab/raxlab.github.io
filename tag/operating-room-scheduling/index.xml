@@ -21,6 +21,25 @@
     </item>
     
     <item>
+      <title>ECML PKDD 2026, European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases</title>
+      <link>https://www.raxlab.science/talk/260907-ecml/</link>
+      <pubDate>Mon, 07 Sep 2026 08:30:00 +0200</pubDate>
+      <guid>https://www.raxlab.science/talk/260907-ecml/</guid>
+      <description>&lt;p&gt;At &lt;strong&gt;ECML PKDD 2026 (European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases)&lt;/strong&gt; in Naples, &lt;strong&gt;Ali Elaswad&lt;/strong&gt; presented our paper 
+&lt;a href=&#34;https://www.raxlab.science/publication/elaswad-2026-ecml/&#34;&gt;Decision-Focused Learning for Operating Room Scheduling Under Uncertain Surgery Durations with Two-Stage Stochastic Optimization&lt;/a&gt;, joint work with Nouri Sakr (The American University in Cairo).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Instead of training surgery-duration predictors only to minimize prediction error, the approach trains them to produce better schedules, comparing several decision-focused models including SPO+.&lt;/li&gt;
+&lt;li&gt;A second-stage recourse step adjusts the schedule as actual surgery durations become known, within a two-stage stochastic programming framework.&lt;/li&gt;
+&lt;li&gt;On about 5,663 neurosurgical records from a Chilean hospital and a large Monte Carlo simulation, the SPO+ model with recourse delivered higher operating room utilization and throughput, and lower 95th-percentile overtime, than the baseline. A tunable penalty parameter lets hospitals align the schedule with their own overtime policy.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The 
+&lt;a href=&#34;https://github.com/alyelaswad/OR-Scheduling&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;code&lt;/a&gt; and a 
+&lt;a href=&#34;https://huggingface.co/datasets/alyelaswad/OR-synthetic-proxy&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;synthetic proxy dataset&lt;/a&gt; are publicly available. This work is part of our 
+&lt;a href=&#34;https://www.raxlab.science/project/fondecyt2023/&#34;&gt;&lt;strong&gt;FONDECYT project&lt;/strong&gt;&lt;/a&gt; and our ongoing collaboration with The American University in Cairo on data-driven healthcare operations.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
       <title>Dealing with Uncertain Surgery Times in Operating Room Scheduling</title>
       <link>https://www.raxlab.science/publication/carrasco-2021-ors-ejor/</link>
       <pubDate>Mon, 16 May 2022 00:00:00 +0000</pubDate>

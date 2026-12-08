@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>invited talk | Homepage</title>
+    <link>https://www.raxlab.science/tag/invited-talk/</link>
+      <atom:link href="https://www.raxlab.science/tag/invited-talk/index.xml" rel="self" type="application/rss+xml" />
+    <description>invited talk</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© Rodrigo A. Carrasco, 2026</copyright><lastBuildDate>Tue, 08 Dec 2026 08:00:00 -0300</lastBuildDate>
+    <image>
+      <url>https://www.raxlab.science/images/icon_hu5d34eb5e588cdfdf4e24081213af8ad4_29191_512x512_fill_lanczos_center_2.png</url>
+      <title>invited talk</title>
+      <link>https://www.raxlab.science/tag/invited-talk/</link>
+    </image>
+    
+    <item>
+      <title>Bridging Prediction and Prescription: Intelligent Decision Support for Complex Systems</title>
+      <link>https://www.raxlab.science/talk/261207-aiglobalminds/</link>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 -0300</pubDate>
+      <guid>https://www.raxlab.science/talk/261207-aiglobalminds/</guid>
+      <description>&lt;p&gt;I was invited to give a lecture at the &lt;strong&gt;AI GlobalMinds Lecture Series&lt;/strong&gt; of &lt;strong&gt;TU Chemnitz&lt;/strong&gt;, a DAAD-funded initiative that brings researchers together with international Master&amp;rsquo;s students, graduates, and early-stage PhD candidates, particularly from Tunisia, Serbia, and Chile.&lt;/p&gt;
+&lt;p&gt;In &lt;strong&gt;&amp;ldquo;Bridging Prediction and Prescription: Intelligent Decision Support for Complex Systems&amp;rdquo;&lt;/strong&gt;, I started with a riddle: what do a radio telescope, a burnt forest, and a solar microgrid have in common? The lecture covered:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Complex systems where decisions get hard&lt;/strong&gt;, starting from our work with the ALMA observatory since 2015, and why optimization is hard but still doable.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The best prediction, the worst decision.&lt;/strong&gt; Why predict-then-optimize is fragile, and why we should give the optimizer the forecast together with its uncertainty, including our work on 
+&lt;a href=&#34;https://www.raxlab.science/project/obervatoryops/&#34;&gt;scheduling data processing at ALMA&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Case 1, salvage logging after wildfires.&lt;/strong&gt; Turning inventory estimation errors into chance constraints, so that forest managers can choose their own risk level.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Case 2, 
+&lt;a href=&#34;https://www.raxlab.science/project/fondef2020gema/&#34;&gt;energy management with storage&lt;/a&gt;.&lt;/strong&gt; Two-stage stochastic optimization with scenarios clustered by the decisions they trigger, not only by the data.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Beyond, and back to people.&lt;/strong&gt; Uncertain resources in observation scheduling at ALMA, exoplanet transit observations, 
+&lt;a href=&#34;https://www.raxlab.science/project/prescriptivemaintenance/&#34;&gt;prescriptive maintenance&lt;/a&gt;, and why decision support still needs humans who set the risk, ask &amp;ldquo;why?&amp;quot;, and can change course.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The main message: we are not just predicting the future, we are optimizing our reaction to it. Much of this work is part of our 
+&lt;a href=&#34;https://www.raxlab.science/project/fondecyt2023/&#34;&gt;&lt;strong&gt;FONDECYT project&lt;/strong&gt;&lt;/a&gt; on scheduling under uncertainty.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>AWS Global Education Executive Summit 2026</title>
+      <link>https://www.raxlab.science/talk/260921-aws/</link>
+      <pubDate>Tue, 22 Sep 2026 08:30:00 +0100</pubDate>
+      <guid>https://www.raxlab.science/talk/260921-aws/</guid>
+      <description>&lt;p&gt;At the &lt;strong&gt;AWS Global Education Executive Summit 2026&lt;/strong&gt; in London, I participated as &lt;strong&gt;Director of Data and Computing&lt;/strong&gt; of Pontificia Universidad Católica de Chile, sharing the work we have been doing at UC&amp;rsquo;s &lt;strong&gt;Vicerrectoría de Inteligencia Digital&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;I joined the research track panel &lt;strong&gt;&amp;ldquo;Driving the Culture of Change with Researchers&amp;rdquo;&lt;/strong&gt;, together with research IT leaders from the University of Manchester and Florida State University, on how to overcome cultural resistance to cloud and AI adoption in academic research. Some of the ideas I shared:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Show value, one discipline at a time.&lt;/strong&gt; With around 1,600 professors at UC, convincing researchers one by one does not scale. Breakthroughs come from small MVPs with champion researchers, ideally outside engineering, whose results speak to their own communities.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Invest in the next generation.&lt;/strong&gt; Training PhD students in cloud and data tools is one of the most effective long-term strategies to change how research is done.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Centralize data to enable collaboration.&lt;/strong&gt; Bringing research data together in the cloud opens new interdisciplinary opportunities, as with unified seismic-station data across Chile.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The summit was a valuable space to exchange experiences with university leaders from around the world on how to bring cloud computing and AI into the core of higher education and research.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

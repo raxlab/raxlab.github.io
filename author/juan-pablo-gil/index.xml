@@ -5,12 +5,36 @@
     <link>https://www.raxlab.science/author/juan-pablo-gil/</link>
       <atom:link href="https://www.raxlab.science/author/juan-pablo-gil/index.xml" rel="self" type="application/rss+xml" />
     <description>Juan Pablo Gil</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© Rodrigo A. Carrasco, 2026</copyright><lastBuildDate>Sun, 05 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© Rodrigo A. Carrasco, 2026</copyright><lastBuildDate>Sun, 05 Jul 2026 08:30:00 +0200</lastBuildDate>
     <image>
       <url>https://www.raxlab.science/author/juan-pablo-gil/avatar_hubcc71fbba7e02e649775599130d7e668_14013_270x270_fill_q90_lanczos_center.jpg</url>
       <title>Juan Pablo Gil</title>
       <link>https://www.raxlab.science/author/juan-pablo-gil/</link>
     </image>
+    
+    <item>
+      <title>SPIE Astronomical Telescopes &#43; Instrumentation 2026</title>
+      <link>https://www.raxlab.science/talk/260706-spie/</link>
+      <pubDate>Sun, 05 Jul 2026 08:30:00 +0200</pubDate>
+      <guid>https://www.raxlab.science/talk/260706-spie/</guid>
+      <description>&lt;p&gt;At &lt;strong&gt;SPIE Astronomical Telescopes + Instrumentation 2026&lt;/strong&gt; in Copenhagen, our group presented two contributions in the &lt;em&gt;Observatory Operations: Strategies, Processes, and Systems X&lt;/em&gt; conference.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Oral talk with Andrés Catalán:&lt;/strong&gt; 
+&lt;a href=&#34;https://www.raxlab.science/publication/catalan-2026-spie/&#34;&gt;From logs to maintenance decisions: explainable transformer-based anomaly detection and subsystem prioritization at Paranal Observatory&lt;/a&gt; (with Gonzalo Ruz and Juan Pablo Gil). We showed a pipeline that uses a sentiment-aware BERT model to flag anomalous operational logs, SHAP to explain which terms drive each flag, and MULTIMOORA to rank subsystem criticality. Applied to more than 5.7 million VLTI logs from GRAVITY, PIONIER, and MATISSE, it turns log analytics into a maintenance playbook. This work is part of our 
+&lt;a href=&#34;https://www.raxlab.science/project/fondecyt2023/&#34;&gt;&lt;strong&gt;FONDECYT project&lt;/strong&gt;&lt;/a&gt; and our 
+&lt;a href=&#34;https://www.raxlab.science/project/prescriptivemaintenance/&#34;&gt;&lt;strong&gt;predictive and prescriptive maintenance&lt;/strong&gt;&lt;/a&gt; line.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Poster with Justin Payan:&lt;/strong&gt; 
+&lt;a href=&#34;https://www.raxlab.science/publication/payan-2026-spie/&#34;&gt;Uncertainty-aware ground-based telescope observation scheduling at ALMA&lt;/a&gt; (with Noemi Barbagli, Ignacio Toledo, Sergio Martin, and Nihar B. Shah). We presented PULSAR, a dynamic scheduler that progressively penalizes global constraint violations and plans ahead under weather and equipment forecast uncertainty. In simulations of ALMA&amp;rsquo;s 2023-2024 cycle, it kept constraint violations within 0.1% (versus 2.2-7.1% for the current scheduler) while completing about 100 more high-priority observations. The 
+&lt;a href=&#34;https://github.com/justinpayan/PULSAR&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;code is available on GitHub&lt;/a&gt;. This work is part of our 
+&lt;a href=&#34;https://www.raxlab.science/project/obervatoryops/&#34;&gt;&lt;strong&gt;observatory operations&lt;/strong&gt;&lt;/a&gt; line.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Together, these works reflect our ongoing collaboration with ESO and ALMA to bring machine learning and operations research into the daily operation of world-class astronomical observatories.&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>From logs to maintenance decisions: explainable transformer-based anomaly detection and subsystem prioritization at Paranal Observatory</title>

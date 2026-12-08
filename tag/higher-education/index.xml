@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>higher education | Homepage</title>
+    <link>https://www.raxlab.science/tag/higher-education/</link>
+      <atom:link href="https://www.raxlab.science/tag/higher-education/index.xml" rel="self" type="application/rss+xml" />
+    <description>higher education</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© Rodrigo A. Carrasco, 2026</copyright><lastBuildDate>Tue, 22 Sep 2026 08:30:00 +0100</lastBuildDate>
+    <image>
+      <url>https://www.raxlab.science/images/icon_hu5d34eb5e588cdfdf4e24081213af8ad4_29191_512x512_fill_lanczos_center_2.png</url>
+      <title>higher education</title>
+      <link>https://www.raxlab.science/tag/higher-education/</link>
+    </image>
+    
+    <item>
+      <title>AWS Global Education Executive Summit 2026</title>
+      <link>https://www.raxlab.science/talk/260921-aws/</link>
+      <pubDate>Tue, 22 Sep 2026 08:30:00 +0100</pubDate>
+      <guid>https://www.raxlab.science/talk/260921-aws/</guid>
+      <description>&lt;p&gt;At the &lt;strong&gt;AWS Global Education Executive Summit 2026&lt;/strong&gt; in London, I participated as &lt;strong&gt;Director of Data and Computing&lt;/strong&gt; of Pontificia Universidad Católica de Chile, sharing the work we have been doing at UC&amp;rsquo;s &lt;strong&gt;Vicerrectoría de Inteligencia Digital&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;I joined the research track panel &lt;strong&gt;&amp;ldquo;Driving the Culture of Change with Researchers&amp;rdquo;&lt;/strong&gt;, together with research IT leaders from the University of Manchester and Florida State University, on how to overcome cultural resistance to cloud and AI adoption in academic research. Some of the ideas I shared:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Show value, one discipline at a time.&lt;/strong&gt; With around 1,600 professors at UC, convincing researchers one by one does not scale. Breakthroughs come from small MVPs with champion researchers, ideally outside engineering, whose results speak to their own communities.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Invest in the next generation.&lt;/strong&gt; Training PhD students in cloud and data tools is one of the most effective long-term strategies to change how research is done.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Centralize data to enable collaboration.&lt;/strong&gt; Bringing research data together in the cloud opens new interdisciplinary opportunities, as with unified seismic-station data across Chile.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The summit was a valuable space to exchange experiences with university leaders from around the world on how to bring cloud computing and AI into the core of higher education and research.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

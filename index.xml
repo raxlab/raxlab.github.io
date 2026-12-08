@@ -13,11 +13,120 @@
     </image>
     
     <item>
+      <title>Bridging Prediction and Prescription: Intelligent Decision Support for Complex Systems</title>
+      <link>https://www.raxlab.science/talk/261207-aiglobalminds/</link>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 -0300</pubDate>
+      <guid>https://www.raxlab.science/talk/261207-aiglobalminds/</guid>
+      <description>&lt;p&gt;I was invited to give a lecture at the &lt;strong&gt;AI GlobalMinds Lecture Series&lt;/strong&gt; of &lt;strong&gt;TU Chemnitz&lt;/strong&gt;, a DAAD-funded initiative that brings researchers together with international Master&amp;rsquo;s students, graduates, and early-stage PhD candidates, particularly from Tunisia, Serbia, and Chile.&lt;/p&gt;
+&lt;p&gt;In &lt;strong&gt;&amp;ldquo;Bridging Prediction and Prescription: Intelligent Decision Support for Complex Systems&amp;rdquo;&lt;/strong&gt;, I started with a riddle: what do a radio telescope, a burnt forest, and a solar microgrid have in common? The lecture covered:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Complex systems where decisions get hard&lt;/strong&gt;, starting from our work with the ALMA observatory since 2015, and why optimization is hard but still doable.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The best prediction, the worst decision.&lt;/strong&gt; Why predict-then-optimize is fragile, and why we should give the optimizer the forecast together with its uncertainty, including our work on 
+&lt;a href=&#34;https://www.raxlab.science/project/obervatoryops/&#34;&gt;scheduling data processing at ALMA&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Case 1, salvage logging after wildfires.&lt;/strong&gt; Turning inventory estimation errors into chance constraints, so that forest managers can choose their own risk level.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Case 2, 
+&lt;a href=&#34;https://www.raxlab.science/project/fondef2020gema/&#34;&gt;energy management with storage&lt;/a&gt;.&lt;/strong&gt; Two-stage stochastic optimization with scenarios clustered by the decisions they trigger, not only by the data.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Beyond, and back to people.&lt;/strong&gt; Uncertain resources in observation scheduling at ALMA, exoplanet transit observations, 
+&lt;a href=&#34;https://www.raxlab.science/project/prescriptivemaintenance/&#34;&gt;prescriptive maintenance&lt;/a&gt;, and why decision support still needs humans who set the risk, ask &amp;ldquo;why?&amp;quot;, and can change course.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The main message: we are not just predicting the future, we are optimizing our reaction to it. Much of this work is part of our 
+&lt;a href=&#34;https://www.raxlab.science/project/fondecyt2023/&#34;&gt;&lt;strong&gt;FONDECYT project&lt;/strong&gt;&lt;/a&gt; on scheduling under uncertainty.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
       <title>Decision-Focused Learning for Operating Room Scheduling Under Uncertain Surgery Durations with Two-Stage Stochastic Optimization</title>
       <link>https://www.raxlab.science/publication/elaswad-2026-ecml/</link>
       <pubDate>Sat, 17 Oct 2026 00:00:00 +0000</pubDate>
       <guid>https://www.raxlab.science/publication/elaswad-2026-ecml/</guid>
       <description></description>
+    </item>
+    
+    <item>
+      <title>AWS Global Education Executive Summit 2026</title>
+      <link>https://www.raxlab.science/talk/260921-aws/</link>
+      <pubDate>Tue, 22 Sep 2026 08:30:00 +0100</pubDate>
+      <guid>https://www.raxlab.science/talk/260921-aws/</guid>
+      <description>&lt;p&gt;At the &lt;strong&gt;AWS Global Education Executive Summit 2026&lt;/strong&gt; in London, I participated as &lt;strong&gt;Director of Data and Computing&lt;/strong&gt; of Pontificia Universidad Católica de Chile, sharing the work we have been doing at UC&amp;rsquo;s &lt;strong&gt;Vicerrectoría de Inteligencia Digital&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;I joined the research track panel &lt;strong&gt;&amp;ldquo;Driving the Culture of Change with Researchers&amp;rdquo;&lt;/strong&gt;, together with research IT leaders from the University of Manchester and Florida State University, on how to overcome cultural resistance to cloud and AI adoption in academic research. Some of the ideas I shared:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Show value, one discipline at a time.&lt;/strong&gt; With around 1,600 professors at UC, convincing researchers one by one does not scale. Breakthroughs come from small MVPs with champion researchers, ideally outside engineering, whose results speak to their own communities.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Invest in the next generation.&lt;/strong&gt; Training PhD students in cloud and data tools is one of the most effective long-term strategies to change how research is done.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Centralize data to enable collaboration.&lt;/strong&gt; Bringing research data together in the cloud opens new interdisciplinary opportunities, as with unified seismic-station data across Chile.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The summit was a valuable space to exchange experiences with university leaders from around the world on how to bring cloud computing and AI into the core of higher education and research.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>ECML PKDD 2026, European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases</title>
+      <link>https://www.raxlab.science/talk/260907-ecml/</link>
+      <pubDate>Mon, 07 Sep 2026 08:30:00 +0200</pubDate>
+      <guid>https://www.raxlab.science/talk/260907-ecml/</guid>
+      <description>&lt;p&gt;At &lt;strong&gt;ECML PKDD 2026 (European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases)&lt;/strong&gt; in Naples, &lt;strong&gt;Ali Elaswad&lt;/strong&gt; presented our paper 
+&lt;a href=&#34;https://www.raxlab.science/publication/elaswad-2026-ecml/&#34;&gt;Decision-Focused Learning for Operating Room Scheduling Under Uncertain Surgery Durations with Two-Stage Stochastic Optimization&lt;/a&gt;, joint work with Nouri Sakr (The American University in Cairo).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Instead of training surgery-duration predictors only to minimize prediction error, the approach trains them to produce better schedules, comparing several decision-focused models including SPO+.&lt;/li&gt;
+&lt;li&gt;A second-stage recourse step adjusts the schedule as actual surgery durations become known, within a two-stage stochastic programming framework.&lt;/li&gt;
+&lt;li&gt;On about 5,663 neurosurgical records from a Chilean hospital and a large Monte Carlo simulation, the SPO+ model with recourse delivered higher operating room utilization and throughput, and lower 95th-percentile overtime, than the baseline. A tunable penalty parameter lets hospitals align the schedule with their own overtime policy.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The 
+&lt;a href=&#34;https://github.com/alyelaswad/OR-Scheduling&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;code&lt;/a&gt; and a 
+&lt;a href=&#34;https://huggingface.co/datasets/alyelaswad/OR-synthetic-proxy&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;synthetic proxy dataset&lt;/a&gt; are publicly available. This work is part of our 
+&lt;a href=&#34;https://www.raxlab.science/project/fondecyt2023/&#34;&gt;&lt;strong&gt;FONDECYT project&lt;/strong&gt;&lt;/a&gt; and our ongoing collaboration with The American University in Cairo on data-driven healthcare operations.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>IFORS 2026, 24th Conference of the International Federation of Operational Research Societies</title>
+      <link>https://www.raxlab.science/talk/260713-ifors/</link>
+      <pubDate>Mon, 13 Jul 2026 08:30:00 +0200</pubDate>
+      <guid>https://www.raxlab.science/talk/260713-ifors/</guid>
+      <description>&lt;p&gt;At &lt;strong&gt;IFORS 2026 (24th Conference of the International Federation of Operational Research Societies)&lt;/strong&gt; in Vienna, our group shared three contributions spanning industrial maintenance, aircraft maintenance planning, and healthcare management.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Ricardo Askenasy&lt;/strong&gt; presented &lt;em&gt;Prognostic-Prescriptive Framework Based on Two-Phase Wiener Processes and Dynamic Programming for Maintenance Optimization&lt;/em&gt; (with Alejandro Mac Cawley, Margarita Castro, Anthony D. Cho, Gonzalo Ruz, Lucas Salcedo, and Tomás Stuck). The framework models equipment degradation as a two-phase Wiener process, estimates remaining useful life from sensor data under uncertainty, and feeds the resulting failure distributions into a dynamic programming model that prescribes risk-aware maintenance actions in wine bottling lines. This work presents results of the 
+&lt;a href=&#34;https://www.raxlab.science/project/fondef2024plasma/&#34;&gt;&lt;strong&gt;PLASMA project&lt;/strong&gt;&lt;/a&gt; in collaboration with Viña Concha y Toro.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Javier Torres&lt;/strong&gt; presented &lt;em&gt;Learning-Informed Rolling Horizon Optimization for Aircraft Maintenance Tasks Scheduling&lt;/em&gt; (with Nouri Sakr). The model schedules maintenance tasks across multiple checks while accounting for variability in task durations and non-routine work, with uncertainty bounds learned from operational data and embedded in a rolling-horizon framework. Validated with data from an airline partner, the best policy yields makespans within 4% of the perfect-information benchmark. This work is part of our 
+&lt;a href=&#34;https://www.raxlab.science/project/fondecyt2023/&#34;&gt;&lt;strong&gt;FONDECYT project&lt;/strong&gt;&lt;/a&gt; and our 
+&lt;a href=&#34;https://www.raxlab.science/project/prescriptivemaintenance/&#34;&gt;&lt;strong&gt;predictive and prescriptive maintenance&lt;/strong&gt;&lt;/a&gt; line.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Raúl Araneda&lt;/strong&gt; presented &lt;em&gt;A Prescriptive Simulation-Hybrid Optimization Framework for Capacity Planning in Minimally Invasive Gynecology&lt;/em&gt;. Combining discrete-event simulation of the full patient pathway with hybrid optimization at CRS Cordillera, Chile, the approach identifies bottlenecks in appointment scheduling and resource allocation and projects a 34% increase in patients receiving timely treatment. This work is part of our 
+&lt;a href=&#34;https://www.raxlab.science/project/fondecyt2023/&#34;&gt;&lt;strong&gt;FONDECYT project&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Together, these talks highlight how our 
+&lt;a href=&#34;https://www.raxlab.science/project/fondecyt2023/&#34;&gt;FONDECYT&lt;/a&gt;, 
+&lt;a href=&#34;https://www.raxlab.science/project/fondef2024plasma/&#34;&gt;PLASMA&lt;/a&gt;, and 
+&lt;a href=&#34;https://www.raxlab.science/project/prescriptivemaintenance/&#34;&gt;maintenance&lt;/a&gt; lines bring operations research and data-driven methods to real decisions in industry, aviation, and public health.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>SPIE Astronomical Telescopes &#43; Instrumentation 2026</title>
+      <link>https://www.raxlab.science/talk/260706-spie/</link>
+      <pubDate>Sun, 05 Jul 2026 08:30:00 +0200</pubDate>
+      <guid>https://www.raxlab.science/talk/260706-spie/</guid>
+      <description>&lt;p&gt;At &lt;strong&gt;SPIE Astronomical Telescopes + Instrumentation 2026&lt;/strong&gt; in Copenhagen, our group presented two contributions in the &lt;em&gt;Observatory Operations: Strategies, Processes, and Systems X&lt;/em&gt; conference.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Oral talk with Andrés Catalán:&lt;/strong&gt; 
+&lt;a href=&#34;https://www.raxlab.science/publication/catalan-2026-spie/&#34;&gt;From logs to maintenance decisions: explainable transformer-based anomaly detection and subsystem prioritization at Paranal Observatory&lt;/a&gt; (with Gonzalo Ruz and Juan Pablo Gil). We showed a pipeline that uses a sentiment-aware BERT model to flag anomalous operational logs, SHAP to explain which terms drive each flag, and MULTIMOORA to rank subsystem criticality. Applied to more than 5.7 million VLTI logs from GRAVITY, PIONIER, and MATISSE, it turns log analytics into a maintenance playbook. This work is part of our 
+&lt;a href=&#34;https://www.raxlab.science/project/fondecyt2023/&#34;&gt;&lt;strong&gt;FONDECYT project&lt;/strong&gt;&lt;/a&gt; and our 
+&lt;a href=&#34;https://www.raxlab.science/project/prescriptivemaintenance/&#34;&gt;&lt;strong&gt;predictive and prescriptive maintenance&lt;/strong&gt;&lt;/a&gt; line.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Poster with Justin Payan:&lt;/strong&gt; 
+&lt;a href=&#34;https://www.raxlab.science/publication/payan-2026-spie/&#34;&gt;Uncertainty-aware ground-based telescope observation scheduling at ALMA&lt;/a&gt; (with Noemi Barbagli, Ignacio Toledo, Sergio Martin, and Nihar B. Shah). We presented PULSAR, a dynamic scheduler that progressively penalizes global constraint violations and plans ahead under weather and equipment forecast uncertainty. In simulations of ALMA&amp;rsquo;s 2023-2024 cycle, it kept constraint violations within 0.1% (versus 2.2-7.1% for the current scheduler) while completing about 100 more high-priority observations. The 
+&lt;a href=&#34;https://github.com/justinpayan/PULSAR&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;code is available on GitHub&lt;/a&gt;. This work is part of our 
+&lt;a href=&#34;https://www.raxlab.science/project/obervatoryops/&#34;&gt;&lt;strong&gt;observatory operations&lt;/strong&gt;&lt;/a&gt; line.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Together, these works reflect our ongoing collaboration with ESO and ALMA to bring machine learning and operations research into the daily operation of world-class astronomical observatories.&lt;/p&gt;
+</description>
     </item>
     
     <item>

@@ -5,12 +5,34 @@
     <link>https://www.raxlab.science/tag/stochastic-optimization/</link>
       <atom:link href="https://www.raxlab.science/tag/stochastic-optimization/index.xml" rel="self" type="application/rss+xml" />
     <description>stochastic optimization</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© Rodrigo A. Carrasco, 2026</copyright><lastBuildDate>Sat, 31 May 2025 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© Rodrigo A. Carrasco, 2026</copyright><lastBuildDate>Tue, 08 Dec 2026 08:00:00 -0300</lastBuildDate>
     <image>
       <url>https://www.raxlab.science/images/icon_hu5d34eb5e588cdfdf4e24081213af8ad4_29191_512x512_fill_lanczos_center_2.png</url>
       <title>stochastic optimization</title>
       <link>https://www.raxlab.science/tag/stochastic-optimization/</link>
     </image>
+    
+    <item>
+      <title>Bridging Prediction and Prescription: Intelligent Decision Support for Complex Systems</title>
+      <link>https://www.raxlab.science/talk/261207-aiglobalminds/</link>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 -0300</pubDate>
+      <guid>https://www.raxlab.science/talk/261207-aiglobalminds/</guid>
+      <description>&lt;p&gt;I was invited to give a lecture at the &lt;strong&gt;AI GlobalMinds Lecture Series&lt;/strong&gt; of &lt;strong&gt;TU Chemnitz&lt;/strong&gt;, a DAAD-funded initiative that brings researchers together with international Master&amp;rsquo;s students, graduates, and early-stage PhD candidates, particularly from Tunisia, Serbia, and Chile.&lt;/p&gt;
+&lt;p&gt;In &lt;strong&gt;&amp;ldquo;Bridging Prediction and Prescription: Intelligent Decision Support for Complex Systems&amp;rdquo;&lt;/strong&gt;, I started with a riddle: what do a radio telescope, a burnt forest, and a solar microgrid have in common? The lecture covered:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Complex systems where decisions get hard&lt;/strong&gt;, starting from our work with the ALMA observatory since 2015, and why optimization is hard but still doable.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The best prediction, the worst decision.&lt;/strong&gt; Why predict-then-optimize is fragile, and why we should give the optimizer the forecast together with its uncertainty, including our work on 
+&lt;a href=&#34;https://www.raxlab.science/project/obervatoryops/&#34;&gt;scheduling data processing at ALMA&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Case 1, salvage logging after wildfires.&lt;/strong&gt; Turning inventory estimation errors into chance constraints, so that forest managers can choose their own risk level.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Case 2, 
+&lt;a href=&#34;https://www.raxlab.science/project/fondef2020gema/&#34;&gt;energy management with storage&lt;/a&gt;.&lt;/strong&gt; Two-stage stochastic optimization with scenarios clustered by the decisions they trigger, not only by the data.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Beyond, and back to people.&lt;/strong&gt; Uncertain resources in observation scheduling at ALMA, exoplanet transit observations, 
+&lt;a href=&#34;https://www.raxlab.science/project/prescriptivemaintenance/&#34;&gt;prescriptive maintenance&lt;/a&gt;, and why decision support still needs humans who set the risk, ask &amp;ldquo;why?&amp;quot;, and can change course.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The main message: we are not just predicting the future, we are optimizing our reaction to it. Much of this work is part of our 
+&lt;a href=&#34;https://www.raxlab.science/project/fondecyt2023/&#34;&gt;&lt;strong&gt;FONDECYT project&lt;/strong&gt;&lt;/a&gt; on scheduling under uncertainty.&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>Equipment, system and method for optimally managing energy in a network for domestic and industrial use</title>
